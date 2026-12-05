@@ -54,6 +54,8 @@ The full academic report presenting the platform design, economic mechanisms, be
 
 ## 🎓 Academic Context
 
-Developed as part of the **Master 1 BDEEM – Behavioral and Digital Economics for Effective Management** program.
+Developed in March 2026 as a team project (2 members) for the **Digital Platforms, Artificial Intelligence and Economics** course, **Master 1 BDEEM – Behavioral and Digital Economics for Effective Management**.
+
+The prototype is a working front-end demonstration with example data (no back-end); it has not been tested with real users or transactions.
 
 The project combined digital platform economics, behavioral economics, mechanism design, and strategic analysis to develop a practical solution to challenges in environmental markets.
